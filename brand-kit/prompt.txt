@@ -1,0 +1,17 @@
+Mo.exe_ - Main Character Prompt (copy exactly, do NOT rephrase)
+Style: Cute pixel art, visible chunky pixels, game sprite style. NOT smooth illustration, NOT photorealistic.
+
+Cute pixel art character of a young man in his early twenties, approximately resembling the attached reference photo, not an exact copy: large expressive brown eyes, thick dark eyebrows, short trimmed reddish-brown beard, plain black baseball cap, large black over-ear headphones resting around his neck, open dark navy button-up shirt over a plain white t-shirt, gentle friendly smile, cute pixel art style with visible chunky pixels and stepped pixel edges, game sprite style, NOT smooth illustration, NOT photorealistic, navy blue and white palette, solid dark navy background, high resolution
+
+Negative prompt:
+no smooth illustration, no clean vector style, no photorealism, no blurry pixels, no long beard, no different outfit, no colored cap, no headphones on ears, no text, no watermark, no extra characters, no logo
+
+Background prompt: cute pixel art background, visible chunky pixels, game background style, navy blue and white palette, no characters, no text
+Element prompt: single pixel art icon, visible chunky pixels, thick black outline, navy blue and white palette, solid dark navy background, no text
+
+Steps for a new pose:
+1. Attach moexe-pixel-front (front reference)
+2. Paste the main prompt exactly
+3. Add one sentence only describing the new pose/expression
+4. Compare: cap, headphones, shirt, short beard, pixel size must match reference
+5. Save accepted image in 01_Character with approved naming
